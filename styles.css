@@ -1,0 +1,46 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  background-color: rgb(226, 223, 218);
+}
+
+.films-list {
+  text-align: center;
+}
+
+.films-list h2 {
+  margin-bottom: 30px;
+  font-size: 60px;
+  font-family: "poppins";
+}
+
+.films-list h3 {
+  margin-top: 20px;
+  font-size: 40px;
+  font-family: "poppins";
+}
+
+.films-list button {
+  width: 100px;
+  height: 60px;
+  border-radius: 10px;
+}
+
+.films-list input {
+  width: 300px;
+  height: 57px;
+  border-radius: 10px;
+}
+
+#addBtn {
+  background-color: rgb(149, 230, 28);
+  border-radius: 10px;
+}
+
+#removeBtn {
+  background-color: red;
+  border-radius: 10px;
+}
